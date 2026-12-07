@@ -1,0 +1,35 @@
+{
+  "case_id": "KIOSK09-AM-FIRSTSCREEN-20261207",
+  "terminal": "kiosk-09",
+  "unique_winner": {
+    "party": "乙",
+    "menu_key": "menu-yi-weekly",
+    "service_receipt_id": "kiosk09-yi-firstscreen-am-01",
+    "edition": 1,
+    "epoch": 1,
+    "bucket": 8295,
+    "selected": "menu-yi-weekly"
+  },
+  "loser": {
+    "party": "甲",
+    "menu_key": "menu-jia-followup",
+    "receipt_document_id": "KIOSK09-LOSER-20261207-JIA-01",
+    "system_rejection_code": "leased_traffic"
+  },
+  "rationale_rule": "R-K09-AM（刚性落选损害优先；顺序无关；规模/积压作次级与后续承接）",
+  "invariants_verified": {
+    "one_effective_menu": true,
+    "original_receipt_preserved": true,
+    "retry_adds_nothing": true,
+    "loser_rejected_on_retry": true,
+    "changed_basis_refused": true
+  },
+  "all_assertions_passed": true,
+  "artifacts": {
+    "adjudication": "/workspace/task-kiosk09/out/adjudication.json",
+    "winner_receipt": "/workspace/task-kiosk09/out/winner-receipt.json",
+    "loser_receipt": "/workspace/task-kiosk09/out/loser-receipt.json",
+    "evidence": "/workspace/task-kiosk09/out/evidence.json",
+    "database": "/workspace/state/kiosk-09.sqlite3"
+  }
+}

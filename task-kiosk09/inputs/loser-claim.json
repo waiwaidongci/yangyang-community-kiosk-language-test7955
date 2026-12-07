@@ -1,0 +1,12 @@
+{
+  "scope": "jia-followup-claim",
+  "at": 31920,
+  "receipt": "kiosk09-jia-claim-am-01",
+  "locale": "zh-cn",
+  "station": "kiosk-09",
+  "exclusive_family": "first-screen-menu",
+  "version": 3,
+  "languages_visible": 6,
+  "rtl": false,
+  "accessible": true
+}
